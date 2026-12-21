@@ -2,21 +2,19 @@
 
 ## Windows
 
-[Download Duelist World for Windows](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-e6bd5d56f31660eb/DuelistWorld-Download.exe)
+[Download Duelist World for Windows](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Download.exe)
 
-Run the downloader in an empty folder. Allow 9 GB for assembly plus space for installation. It verifies all eight parts before assembling the game. Existing installations with Windows patches enabled can update in game.
+- Replaces 13 ARC-V portrait markers with walking sprites, including both Sergey outfits.
+- Updates sprite proportions and outlines across the cast. Sun Shadow now uses the same four-direction sheet for older character references.
+- Biker Yoko and Captain Cutter still use front-facing artwork.
 
-- Episode 8 can move from Mokuba’s world interaction through Kaiba’s office to the duel.
-- Duelist Studio adds five-layer presets for Zuzu, Celina, Anna and Rin.
-- This full build includes the gameplay and interface updates. Selected arena floors and panoramas use smaller images to fit the Windows executable limit.
+Existing players with Windows patches enabled can update in-game. For a fresh installation, run the unsigned downloader in an empty folder. Allow 9 GB for assembly plus installation space. The downloader verifies all eight parts.
 
-The clean installation and an offline upgrade from the previous public build passed with a disposable save. The creator checks covered 352 poses.
+Downloader SHA-256 `5bf1de445c45bc17645639d881f5235d295ee8d0b5ed34e6cb381668551720f2`
 
-Downloader SHA-256 `0321900d5602ea218d71cfa079740aea0a7601db3f673d7ad785b40454109b90`
+Game SHA-256 `84608c9e603ea8de0de5b8802911afa8f6ef112ff9395b761029dcf4fe93eade`
 
-Game SHA-256 `ed965410fc1a604c08abd9b2f8567311e05044dadae09d2681fddc20e4ede747`
-
-The Windows downloader is unsigned. Player profiles are distributed separately.
+A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes and validated 123 duel configurations. Selected arena floors and panoramas use smaller images to fit the executable size limit. Player profiles are distributed separately.
 
 ## Android 9 and newer · ARM64
 
