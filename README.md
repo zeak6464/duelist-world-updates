@@ -1,24 +1,22 @@
 # Duelist World downloads
 
-## Download Duelist World for Windows
+## Windows
 
-**[Download the Windows downloader](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-76667aeec82eb2ef/DuelistWorld-Download.exe)**
+[Download Duelist World for Windows](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-e6bd5d56f31660eb/DuelistWorld-Download.exe)
 
-1. Save `DuelistWorld-Download.exe` in an empty folder on a drive with at least 9 GB free.
-2. Run it and press Enter. It downloads the 4.29 GB game in eight parts and checks each one before assembling the game. If interrupted, run it again in the same folder to reuse completed parts.
-3. When you see **Ready to play**, open `Duelist World.exe` in that folder.
+Run the downloader in an empty folder. Allow 9 GB for assembly plus space for installation. It verifies all eight parts before assembling the game. Existing installations with Windows patches enabled can update in game.
 
-The downloader is unsigned. You only need the linked file. It fetches the parts automatically. The game's Windows updater handles incremental patches.
+- Episode 8 can move from Mokuba’s world interaction through Kaiba’s office to the duel.
+- Duelist Studio adds five-layer presets for Zuzu, Celina, Anna and Rin.
+- This full build includes the gameplay and interface updates. Selected arena floors and panoramas use smaller images to fit the Windows executable limit.
 
-<details>
-<summary>SHA-256 checksums</summary>
+The clean installation and an offline upgrade from the previous public build passed with a disposable save. The creator checks covered 352 poses.
 
-- Downloader `0adf712550b82b80b6588cd8f6bc85fda52e3fdf66da9dd661f25fc1018df072`
-- Game `eb94389ee5e777f717c6569982d19d8f06ca6507c3cbdff4a2a241430eb08975`
+Downloader SHA-256 `0321900d5602ea218d71cfa079740aea0a7601db3f673d7ad785b40454109b90`
 
-</details>
+Game SHA-256 `ed965410fc1a604c08abd9b2f8567311e05044dadae09d2681fddc20e4ede747`
 
-Player profiles are distributed separately.
+The Windows downloader is unsigned. Player profiles are distributed separately.
 
 ## Android 9 and newer · ARM64
 
