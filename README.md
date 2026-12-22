@@ -51,16 +51,16 @@ A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes an
 
 ## Android 9 and newer · ARM64
 
-[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-40/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-40/DuelistWorld-Android.apk.sha256)
+[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-41/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-41/DuelistWorld-Android.apk.sha256)
 
-**Build 40 addresses a Free Duel startup issue and adds clearer response prompts.** Try Free Duel → Player vs CPU → Standard Duel. If the game closes, please report your phone model, Android version, decks and the last screen you saw.
+**Build 41 updates duel loop handling, Xyz summons and CPU decisions.** If a duel gets stuck, please include the mode, card names and last few duel log entries in your report.
 
-Players on builds 37, 38 and 39 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
+Players on builds 37 through 40 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
 
 Open **Settings → Updates** and tap **Download**. When a patch is available for your build, only the changes and installer metadata are downloaded. Keep about 3 GB free to rebuild the installer locally. Save your game, tap **Install**, allow Duelist World as a source if prompted, return and tap **Install** again, then approve Android’s update prompt. Reopen the game afterward. If a matching patch is unavailable, use the full APK above. The game handles .gz files automatically.
 
 [Android 6–8.1 legacy download](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk) · [Legacy checksum](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk.sha256). Those systems cannot follow this signing-key rotation. The older debug-signed build remains available and does not include these fixes.
 
-Build 40 passed two Standard Duel starts in the Android 14 emulator, with the player and CPU each going first. Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
+Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
 
-APK SHA-256 `35f4b4707689f8482ea07197504b4cc08e8eb5a2c2ccae6d080c8d2ff978b340`
+APK SHA-256 `da8baee9efc136366905de6d658f2c2b98b20812eca8d10fd386e093eafb4559`
