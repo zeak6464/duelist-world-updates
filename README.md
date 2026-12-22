@@ -2,14 +2,26 @@
 
 ## Windows
 
+### Already have the Windows game?
+
+**[Download the Windows updater fix (837 KB)](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/Enable-Windows-Patches.zip)**
+
+1. Close Duelist World and extract the ZIP.
+2. Run **Enable-Windows-Patches.cmd** and select your existing standalone **Duelist World.exe** or **Duelist World Portable.exe**. Keep about 4.3 GB free beside it for this one-time local replacement.
+3. Open the same EXE. Use **Settings → Updates** for game patches.
+
+You can skip the full game download. The launcher moves the active installation into a single `Current` folder and replaces only changed files and affected resource archives. Older version folders are left untouched. This fix is for standalone installations only.
+
+Updater ZIP SHA-256 `82b351380492d8994e8a91e4975433e97b50d1af57f747bf30356a8a1a9626ef`
+
+### New Windows installation
+
 **[Download Windows Setup](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Setup.exe)** · **[Download Windows Portable](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Portable.exe)**
 
 Run one unsigned downloader in an empty, writable folder. Press Enter to download the game (4.29 GB). Allow 9 GB free for assembly plus space for installation and updates. The downloader checks all eight parts and the finished game.
 
 - **Setup** — Open `Duelist World.exe` after the download. Choose a folder on any writable drive. Hold Shift while opening the game to change the location. Saves stay in your Windows profile.
 - **Portable** — Copy the entire `Duelist World Portable` folder to your USB drive and open `Duelist World Portable.exe`. Keep the launcher, `portable.txt` and `Portable Data` together. This version starts with a separate save and keeps it on the drive. Close the game before ejecting.
-
-Existing players can still update in-game. To get the new location options, use one of the downloads above.
 
 <details>
 <summary>SHA-256 checksums</summary>
