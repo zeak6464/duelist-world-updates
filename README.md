@@ -2,13 +2,23 @@
 
 ## Windows
 
+### Duel loops and card effects
+
+- The duel log recognizes recurring effects. Players can declare repeats for eligible loops, and the CPU can complete the sequence and move on.
+- Corrected Xyz material checks and CPU decisions for optional responses. Fixed a repeated tribute cancellation in Speed Duel.
+- Fixed script errors involving linked monsters, battle costs and team targets.
+
+Open **Settings → Updates** and restart when prompted. The patch is **6.06 MB** from the previous Windows release. Older installations may need a larger download.
+
+In a targeted test of 11,597 card IDs, 5,140 resolved at least once. For 6,125 IDs, the tests showed neither a resolution nor an expected effect. These cards still need verification. If a duel gets stuck, please include the mode, card names and last few duel log entries in your report.
+
 ### Update the Windows launcher in game
 
 1. Open your existing standalone game. Accept the startup update or go to **Settings → Updates** and check for updates.
 2. Download the patch, restart when prompted, and let the game load. **The launcher upgrade is included.** You can skip the ZIP.
 3. Exit normally and give Windows a moment to finish replacing the launcher. Open the same game EXE again. After the next successful exit, allow several minutes for the first cleanup.
 
-The patch is **4.79 MB** from the latest ARC-V standalone build. Earlier installations may need larger patches for missed game content. If your old launcher updates through Google Drive, restart and check again after that update.
+Earlier installations may need larger patches for missed game content. If your old launcher updates through Google Drive, restart and check again after that update.
 
 **Free space for this transition.** Older launchers can still stage a full installation before switching over. Allow about 10 GB in the installation location and 4.3 GB beside the original EXE for temporary files. Keep the original EXE for future patches.
 
@@ -17,7 +27,7 @@ The patch is **4.79 MB** from the latest ARC-V standalone build. Earlier install
 <details>
 <summary>Recovery option if you cannot start the in-game updater</summary>
 
-Close the game, extract the [launcher recovery ZIP](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-bb0c014e732ec3ba/Enable-Windows-Patches.zip), run **Enable-Windows-Patches.cmd** and select your existing standalone game EXE. This one-time replacement needs about 4.3 GB beside the EXE. Reopen the game and check for updates.
+Close the game, extract the [launcher recovery ZIP](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-a58eba562d809b57/Enable-Windows-Patches.zip), run **Enable-Windows-Patches.cmd** and select your existing standalone game EXE. This one-time replacement needs about 4.3 GB beside the EXE. Reopen the game and check for updates.
 
 ZIP SHA-256 `69321be5c754590d2b4abd66b149e25216bad5481267b352f589f524045b27a3`
 
