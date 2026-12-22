@@ -2,21 +2,26 @@
 
 ## Windows
 
-### Already have the Windows game?
+### Update the Windows launcher in game
 
-**[Download the Windows launcher with automatic cleanup (840 KB)](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/Enable-Windows-Patches.zip)**
+1. Open your existing standalone game. Accept the startup update or go to **Settings → Updates** and check for updates.
+2. Download the patch, restart when prompted, and let the game load. **The launcher upgrade is included.** You can skip the ZIP.
+3. Exit normally and give Windows a moment to finish replacing the launcher. Open the same game EXE again. After the next successful exit, allow several minutes for the first cleanup.
 
-Install this once, even if you installed the previous patch helper. You can keep your existing standalone game and skip the full download.
+The patch is **4.79 MB** from the latest ARC-V standalone build. Earlier installations may need larger patches for missed game content. If your old launcher updates through Google Drive, restart and check again after that update.
 
-1. Close Duelist World and extract the ZIP.
-2. Run **Enable-Windows-Patches.cmd** and select your existing standalone **Duelist World.exe** or **Duelist World Portable.exe**. The one-time upgrade needs about 4.3 GB of free space on the drive containing that EXE.
-3. Open the same EXE, play, then exit normally. Allow several minutes for the first cleanup to finish.
+**Free space for this transition.** Older launchers can still stage a full installation before switching over. Allow about 10 GB in the installation location and 4.3 GB beside the original EXE for temporary files. Keep the original EXE for future patches.
 
-**Automatic cleanup** runs after a successful exit for the default desktop installation in `%LOCALAPPDATA%\Duelist World\Standalone`. It removes verified duplicate game files from older installations and clears folders that become empty. Saves, decks, custom files and archives with unmatched content stay in place. Some old folders may remain. Cleanup skips portable and custom installation locations.
+**Automatic cleanup** checks the default desktop installation in `%LOCALAPPDATA%\Duelist World\Standalone`. It removes verified duplicate game files from old versions and leaves saves, decks, modified files and unrecognized content in place. Some old folders may remain. Cleanup skips portable and custom install locations. Future patches reuse one active installation.
 
-Use **Settings → Updates** for future game patches. The launcher keeps one active installation and replaces changed files and affected resource archives.
+<details>
+<summary>Recovery option if you cannot start the in-game updater</summary>
 
-Updater ZIP SHA-256 `69321be5c754590d2b4abd66b149e25216bad5481267b352f589f524045b27a3`
+Close the game, extract the [launcher recovery ZIP](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-bb0c014e732ec3ba/Enable-Windows-Patches.zip), run **Enable-Windows-Patches.cmd** and select your existing standalone game EXE. This one-time replacement needs about 4.3 GB beside the EXE. Reopen the game and check for updates.
+
+ZIP SHA-256 `69321be5c754590d2b4abd66b149e25216bad5481267b352f589f524045b27a3`
+
+</details>
 
 ### New Windows installation
 
