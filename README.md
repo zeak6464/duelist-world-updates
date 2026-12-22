@@ -30,14 +30,16 @@ A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes an
 
 ## Android 9 and newer · ARM64
 
-[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-38/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-38/DuelistWorld-Android.apk.sha256)
+[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-39/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-39/DuelistWorld-Android.apk.sha256)
 
-**Build 38 includes 13 ARC-V portrait replacements, updated walking sprites and a Sun Shadow fix.** Players on build 37 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
+**Build 39 fixes campaign maps that appeared cut off in the bottom-left corner on high-density displays.** Turn on auto-rotate and hold your phone sideways. The map fits between the movement pad and the interaction buttons so the objective stays visible.
+
+Players on builds 37 and 38 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
 
 Open **Settings → Updates** and tap **Download**. When a patch is available for your build, only the changes and installer metadata are downloaded. Keep about 3 GB free to rebuild the installer locally. Save your game, tap **Install**, allow Duelist World as a source if prompted, return and tap **Install** again, then approve Android’s update prompt. Reopen the game afterward. If a matching patch is unavailable, use the full APK above. The game handles .gz files automatically.
 
 [Android 6–8.1 legacy download](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk) · [Legacy checksum](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk.sha256). Those systems cannot follow this signing-key rotation. The older debug-signed build remains available and does not include these fixes.
 
-Build 38 installed over build 37 and reached the title screen in landscape. The Android 14 emulator used 4 KB memory pages. Physical devices and 16 KB pages remain unverified. In testing, the office scene could crop at higher display densities and a character could be missing. If the first launch stays black after an update, close the app and reopen it in landscape.
+Build 39 was tested in the Android 14 emulator with 4 KB memory pages. Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
 
-APK SHA-256 `9c4fa79a128958f7aed780eacb7af31e41b07757c048df98d5033cc1169e78ea`
+APK SHA-256 `2f75756661fa7905a1045c0a83df580c8ee09d9bebf02e8996f42e0ad815d802`
