@@ -2,17 +2,29 @@
 
 ## Windows
 
-[Download Duelist World for Windows](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Download.exe)
+**[Download Windows Setup](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Setup.exe)** · **[Download Windows Portable](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Portable.exe)**
+
+Run one unsigned downloader in an empty, writable folder. Press Enter to download the game (4.29 GB). Allow 9 GB free for assembly plus space for installation and updates. The downloader checks all eight parts and the finished game.
+
+- **Setup** — Open `Duelist World.exe` after the download. Choose a folder on any writable drive. Hold Shift while opening the game to change the location. Saves stay in your Windows profile.
+- **Portable** — Copy the entire `Duelist World Portable` folder to your USB drive and open `Duelist World Portable.exe`. Keep the launcher, `portable.txt` and `Portable Data` together. This version starts with a separate save and keeps it on the drive. Close the game before ejecting.
+
+Existing players can still update in-game. To get the new location options, use one of the downloads above.
+
+<details>
+<summary>SHA-256 checksums</summary>
+
+- Setup downloader `3028faf52dfe0cfc777893f7bf725ecd69f33b12637118ee5da13b3d1221398f`
+- Portable downloader `e52f0de46366168d6b55121de8de9f37014e477bf7d8e27847e87391011b77d6`
+- Assembled game for both versions `efa22126a509037844895b0db465fc847b64517bb105902ff168489d8be8913f`
+
+</details>
+
+### ARC-V campaign update
 
 - Replaces 13 ARC-V portrait markers with walking sprites, including both Sergey outfits.
 - Updates sprite proportions and outlines across the cast. Sun Shadow now uses the same four-direction sheet for older character references.
 - Biker Yoko and Captain Cutter still use front-facing artwork.
-
-Existing players with Windows patches enabled can update in-game. For a fresh installation, run the unsigned downloader in an empty folder. Allow 9 GB for assembly plus installation space. The downloader verifies all eight parts.
-
-Downloader SHA-256 `5bf1de445c45bc17645639d881f5235d295ee8d0b5ed34e6cb381668551720f2`
-
-Game SHA-256 `84608c9e603ea8de0de5b8802911afa8f6ef112ff9395b761029dcf4fe93eade`
 
 A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes and validated 123 duel configurations. Selected arena floors and panoramas use smaller images to fit the executable size limit. Player profiles are distributed separately.
 
