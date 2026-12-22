@@ -4,15 +4,19 @@
 
 ### Already have the Windows game?
 
-**[Download the Windows updater fix (837 KB)](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/Enable-Windows-Patches.zip)**
+**[Download the Windows launcher with automatic cleanup (840 KB)](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/Enable-Windows-Patches.zip)**
+
+Install this once, even if you installed the previous patch helper. You can keep your existing standalone game and skip the full download.
 
 1. Close Duelist World and extract the ZIP.
-2. Run **Enable-Windows-Patches.cmd** and select your existing standalone **Duelist World.exe** or **Duelist World Portable.exe**. Keep about 4.3 GB free beside it for this one-time local replacement.
-3. Open the same EXE. Use **Settings → Updates** for game patches.
+2. Run **Enable-Windows-Patches.cmd** and select your existing standalone **Duelist World.exe** or **Duelist World Portable.exe**. The one-time upgrade needs about 4.3 GB of free space on the drive containing that EXE.
+3. Open the same EXE, play, then exit normally. Allow several minutes for the first cleanup to finish.
 
-You can skip the full game download. The launcher moves the active installation into a single `Current` folder and replaces only changed files and affected resource archives. Older version folders are left untouched. This fix is for standalone installations only.
+**Automatic cleanup** runs after a successful exit for the default desktop installation in `%LOCALAPPDATA%\Duelist World\Standalone`. It removes verified duplicate game files from older installations and clears folders that become empty. Saves, decks, custom files and archives with unmatched content stay in place. Some old folders may remain. Cleanup skips portable and custom installation locations.
 
-Updater ZIP SHA-256 `82b351380492d8994e8a91e4975433e97b50d1af57f747bf30356a8a1a9626ef`
+Use **Settings → Updates** for future game patches. The launcher keeps one active installation and replaces changed files and affected resource archives.
+
+Updater ZIP SHA-256 `69321be5c754590d2b4abd66b149e25216bad5481267b352f589f524045b27a3`
 
 ### New Windows installation
 
