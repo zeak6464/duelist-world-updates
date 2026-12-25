@@ -1,5 +1,19 @@
 # Duelist World downloads
 
+## Current paired update — December 25, 2026
+
+| Platform | Exact version | Download / release notes |
+| --- | --- | --- |
+| Windows | **2026.12.25.7** | [Windows update](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-d0d40e17b841c6a3) — existing installations: Settings → Updates |
+| Android (9+, ARM64) | **Build 48** | [Download APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk) · [Android release notes](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-48) |
+
+Both include the same season-campaign **My Deck / Story Deck** choice, Dark Sage/Makiu story-duel fix and alternate-print deck-editor tools. Windows also has the repaired artwork repository downloader; Android uses its existing mobile-safe asset and input implementation and does not include the Windows downloader or all desktop scan files.
+
+Please include the **platform, exact displayed build, duel/campaign mode, steps and last duel log** when reporting a bug. Windows and Android use different internal updater version formats; the versions above identify the same shared update cohort. The Windows installer links below are bootstrap downloads: after setup, use Settings → Updates to reach the current build.
+
+Windows payload SHA-256: `D0D40E17B841C6A37309F6AF2978CB855E866E22E2C73AF8506483C502F97D3C`  
+Android APK SHA-256: `27cc65cdb198a2a2b11478cace2b79d6d32310fc791343fae2e430e6565286cb`
+
 ## Windows
 
 ### Duel loops and card effects
@@ -61,11 +75,11 @@ A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes an
 
 ## Android 9 and newer · ARM64
 
-[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-47/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-47/DuelistWorld-Android.apk.sha256)
+[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk.sha256)
 
-**Build 47 adds Android keyboard and file picker support in Duelist Forge.** Open **More → Game Editor → Cards**. Tap a field to type, then tap **Done**. Tap **Import JSON / Lua** to choose a Forge JSON card from Downloads. To convert supported Lua effects into blocks, open an editable Standard card first and select its script. Review your card and tap **Save record**.
+**Build 48** adds custom season decks, the corrected Dark Sage / Makiu interaction, and alternate-print deck editing. Build 47's Android keyboard and Forge file picker remain included.
 
-Players on builds 37–41 and 43–46 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
+Players on builds 37–41 and 43–47 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
 
 Open **Settings → Updates** and tap **Download**. When a patch is available for your build, only the changes and installer metadata are downloaded. Keep about 3 GB free to rebuild the installer locally. Save your game, tap **Install**, allow Duelist World as a source if prompted, return and tap **Install** again, then approve Android’s update prompt. Reopen the game afterward. If a matching patch is unavailable, use the full APK above. The game handles .gz files automatically.
 
@@ -73,4 +87,4 @@ Open **Settings → Updates** and tap **Download**. When a patch is available fo
 
 Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
 
-APK SHA-256 `7470542a1bce0c2e81e2cfd3f313bccdc42e24e01e3eb37a2efe75ec9f312293`
+APK SHA-256 `27cc65cdb198a2a2b11478cace2b79d6d32310fc791343fae2e430e6565286cb`
