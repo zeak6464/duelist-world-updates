@@ -61,11 +61,11 @@ A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes an
 
 ## Android 9 and newer · ARM64
 
-[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-46/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-46/DuelistWorld-Android.apk.sha256)
+[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-47/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-47/DuelistWorld-Android.apk.sha256)
 
-**Build 46 reduces memory use during long story sessions.** It releases scenery when changing maps and limits the number of ZEXAL stills kept in memory.
+**Build 47 adds Android keyboard and file picker support in Duelist Forge.** Open **More → Game Editor → Cards**. Tap a field to type, then tap **Done**. Tap **Import JSON / Lua** to choose a Forge JSON card from Downloads. To convert supported Lua effects into blocks, open an editable Standard card first and select its script. Review your card and tap **Save record**.
 
-Players on builds 37–41 and 43–45 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
+Players on builds 37–41 and 43–46 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
 
 Open **Settings → Updates** and tap **Download**. When a patch is available for your build, only the changes and installer metadata are downloaded. Keep about 3 GB free to rebuild the installer locally. Save your game, tap **Install**, allow Duelist World as a source if prompted, return and tap **Install** again, then approve Android’s update prompt. Reopen the game afterward. If a matching patch is unavailable, use the full APK above. The game handles .gz files automatically.
 
@@ -73,4 +73,4 @@ Open **Settings → Updates** and tap **Download**. When a patch is available fo
 
 Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
 
-APK SHA-256 `cae699b827d84bde292db5e6db852e85bcb6319469aea10b89782dca9ade3109`
+APK SHA-256 `7470542a1bce0c2e81e2cfd3f313bccdc42e24e01e3eb37a2efe75ec9f312293`
