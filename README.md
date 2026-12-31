@@ -1,90 +1,91 @@
 # Duelist World downloads
 
-## Current paired update — December 25, 2026
+## Update 49 — December 31, 2026
 
-| Platform | Exact version | Download / release notes |
-| --- | --- | --- |
-| Windows | **2026.12.25.7** | [Windows update](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-d0d40e17b841c6a3) — existing installations: Settings → Updates |
-| Android (9+, ARM64) | **Build 48** | [Download APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk) · [Android release notes](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-48) |
+[Windows folder release](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-folder-49) · [Android Build 49](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-49)
 
-Both include the same season-campaign **My Deck / Story Deck** choice, Dark Sage/Makiu story-duel fix and alternate-print deck-editor tools. Windows also has the repaired artwork repository downloader; Android uses its existing mobile-safe asset and input implementation and does not include the Windows downloader or all desktop scan files.
+[Get the Windows folder release](#windows-folder-download) · [Install both Android APKs](#android-installation)
 
-Please include the **platform, exact displayed build, duel/campaign mode, steps and last duel log** when reporting a bug. Windows and Android use different internal updater version formats; the versions above identify the same shared update cohort. The Windows installer links below are bootstrap downloads: after setup, use Settings → Updates to reach the current build.
+## Windows folder download
 
-Windows payload SHA-256: `D0D40E17B841C6A37309F6AF2978CB855E866E22E2C73AF8506483C502F97D3C`  
-Android APK SHA-256: `27cc65cdb198a2a2b11478cace2b79d6d32310fc791343fae2e430e6565286cb`
+### Update an existing Windows game
 
-## Windows
+1. If you have an older standalone EXE, use **Settings → Updates** first to reach **2026.12.25.7** (D0D4). Then close the game. [Earlier launcher instructions](https://github.com/zeak6464/duelist-world-updates/blob/f2fbb7b4e032326e1af46ca0ae9eb3c1cf8748d6/README.md#windows).
+2. Save [Update-DuelistWorld-49.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Update-DuelistWorld-49.exe) in a new folder and run it. Select your existing standalone EXE. The updater checks it and downloads **1.32 GB in five sections**. If interrupted, run the updater again in the same folder. It reuses every completed, verified section.
+3. Extract the resulting **DuelistWorld-Windows.zip** to a new writable folder. Keep the previous game until you confirm your saves. The old EXE stays unchanged.
+4. [Choose your save location](#choose-your-saves-before-first-launch) before starting **Duelist World\Duelist World.exe**.
 
-### Duel loops and card effects
+Updater SHA-256 `f8eeea027bb21489eba30a813c938cce02a75eb170d4f7f80f0dd08db248bf2c`
 
-- The duel log recognizes recurring effects. Players can declare repeats for eligible loops, and the CPU can complete the sequence and move on.
-- Corrected Xyz material checks and CPU decisions for optional responses. Fixed a repeated tribute cancellation in Speed Duel.
-- Fixed script errors involving linked monsters, battle costs and team targets.
+### Full download for new installations and other versions
 
-Open **Settings → Updates** and restart when prompted. The patch is **6.06 MB** from the previous Windows release. Older installations may need a larger download.
+Use this option if you do not have the original standalone EXE or the updater cannot verify it.
 
-In a targeted test of 11,597 card IDs, 5,140 resolved at least once. For 6,125 IDs, the tests showed neither a resolution nor an expected effect. These cards still need verification. If a duel gets stuck, please include the mode, card names and last few duel log entries in your report.
+1. Save [Download-DuelistWorld-Windows.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Download-DuelistWorld-Windows.exe) in an empty writable folder. Allow about 18 GB free for all four parts, the assembled ZIP and the extracted game.
+2. Run the downloader. It verifies each part and joins all four into a single ZIP. If interrupted, run it again in the same folder.
+3. Extract **DuelistWorld-Windows.zip** to a new writable folder. Choose your save location before opening **Duelist World\Duelist World.exe**.
 
-### Update the Windows launcher in game
+Downloader SHA-256 `c95254e65dce2009aab6b7e5c80c60fa418c479a3f2462c2c9560d23bb9e76fe`
 
-1. Open your existing standalone game. Accept the startup update or go to **Settings → Updates** and check for updates.
-2. Download the patch, restart when prompted, and let the game load. **The launcher upgrade is included.** You can skip the ZIP.
-3. Exit normally and give Windows a moment to finish replacing the launcher. Open the same game EXE again. After the next successful exit, allow several minutes for the first cleanup.
+### Choose your saves before first launch
 
-Earlier installations may need larger patches for missed game content. If your old launcher updates through Google Drive, restart and check again after that update.
+- **Existing desktop saves** — Rename `portable.txt` beside the new EXE to `portable.disabled` to use the usual Windows profile.
+- **Portable saves** — Leave `portable.txt` in place to save in `Portable Data` beside the EXE. To bring an existing portable profile across, close the game and copy your old `Portable Data\LOVE` folder into the new `Portable Data` folder. Keep the old copy until you have checked your saves.
 
-**Free space for this transition.** Older launchers can still stage a full installation before switching over. Allow about 10 GB in the installation location and 4.3 GB beside the original EXE for temporary files. Keep the original EXE for future patches.
+### Manual download
 
-**Automatic cleanup** checks the default desktop installation in `%LOCALAPPDATA%\Duelist World\Standalone`. It removes verified duplicate game files from old versions and leaves saves, decks, modified files and unrecognized content in place. Some old folders may remain. Cleanup skips portable and custom install locations. Future patches reuse one active installation.
+Save all four parts in one folder with the downloader and run it there. You can also use the [PowerShell script](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Download-DuelistWorld-Windows.ps1) with `powershell -NoProfile -File .\Download-DuelistWorld-Windows.ps1 -Offline`.
 
-<details>
-<summary>Recovery option if you cannot start the in-game updater</summary>
+[Part 1](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.001) · [Part 2](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.002) · [Part 3](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.003) · [Part 4](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.004) · [ZIP checksum](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.sha256)
 
-Close the game, extract the [launcher recovery ZIP](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-a58eba562d809b57/Enable-Windows-Patches.zip), run **Enable-Windows-Patches.cmd** and select your existing standalone game EXE. This one-time replacement needs about 4.3 GB beside the EXE. Reopen the game and check for updates.
+- PowerShell script SHA-256 `4998cfc0364270978e696472ab1985ed4aedf0aa795c0781a411caa2888819ae`
+- Assembled ZIP SHA-256 `de6fef6be205bbb73d0c1cd1db567821e7091c2883ab5bd6e85a652702d4aa79`
 
-ZIP SHA-256 `69321be5c754590d2b4abd66b149e25216bad5481267b352f589f524045b27a3`
-
-</details>
-
-### New Windows installation
-
-**[Download Windows Setup](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Setup.exe)** · **[Download Windows Portable](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-afe4234852cbd88b/DuelistWorld-Portable.exe)**
-
-Run one unsigned downloader in an empty, writable folder. Press Enter to download the game (4.29 GB). Allow 9 GB free for assembly plus space for installation and updates. The downloader checks all eight parts and the finished game.
-
-- **Setup** — Open `Duelist World.exe` after the download. Choose a folder on any writable drive. Hold Shift while opening the game to change the location. Saves stay in your Windows profile.
-- **Portable** — Copy the entire `Duelist World Portable` folder to your USB drive and open `Duelist World Portable.exe`. Keep the launcher, `portable.txt` and `Portable Data` together. This version starts with a separate save and keeps it on the drive. Close the game before ejecting.
-
-<details>
-<summary>SHA-256 checksums</summary>
-
-- Setup downloader `3028faf52dfe0cfc777893f7bf725ecd69f33b12637118ee5da13b3d1221398f`
-- Portable downloader `e52f0de46366168d6b55121de8de9f37014e477bf7d8e27847e87391011b77d6`
-- Assembled game for both versions `efa22126a509037844895b0db465fc847b64517bb105902ff168489d8be8913f`
-
-</details>
-
-### ARC-V campaign update
-
-- Replaces 13 ARC-V portrait markers with walking sprites, including both Sergey outfits.
-- Updates sprite proportions and outlines across the cast. Sun Shadow now uses the same four-direction sheet for older character references.
-- Biker Yoko and Captain Cutter still use front-facing artwork.
-
-A clean install passed on Windows. The game loaded 165 ARC-V overworld scenes and validated 123 duel configurations. Selected arena floors and panoramas use smaller images to fit the executable size limit. Player profiles are distributed separately.
+<a id="android-installation"></a>
 
 ## Android 9 and newer · ARM64
 
-[Download Duelist World for Android](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk) · [SHA-256 file](https://github.com/zeak6464/duelist-world-updates/releases/download/android-48/DuelistWorld-Android.apk.sha256)
+**Build 49 requires both files.** [Base APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-49/DuelistWorld-Android.apk) · [HD APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-49/DuelistWorld-Android-hd.apk)
 
-**Build 48** adds custom season decks, the corrected Dark Sage / Makiu interaction, and alternate-print deck editing. Build 47's Android keyboard and Forge file picker remain included.
+Players upgrading from Build 48 or earlier need the full pair once. Download both APKs to the same folder and install them together using a split APK installer. Keep your existing app installed to preserve your saves. If Android rejects the update, keep the current installation.
 
-Players on builds 37–41 and 43–47 can update in game. If you have [build 35](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-35) or earlier, install the full APK once over your existing game. Keep the app installed to preserve saves. The package remains com.duelistworld.game and uses the release signing key introduced with build 35. If Android refuses the update, keep your existing installation.
+The two downloads total 4.05 GB. Leave extra internal storage for Android to stage the update. In emulator tests, 5 GB free was insufficient and the upgrade succeeded with 11.3 GB free before streaming the APKs from a PC. The existing 400 DP balance carried over. Storage needs vary by device.
 
-Open **Settings → Updates** and tap **Download**. When a patch is available for your build, only the changes and installer metadata are downloaded. Keep about 3 GB free to rebuild the installer locally. Save your game, tap **Install**, allow Duelist World as a source if prompted, return and tap **Install** again, then approve Android’s update prompt. Reopen the game afterward. If a matching patch is unavailable, use the full APK above. The game handles .gz files automatically.
+With Android platform tools and one authorized device connected, run this command in the download folder.
+
+```sh
+adb install-multiple -r DuelistWorld-Android.apk DuelistWorld-Android-hd.apk
+```
+
+### SHA-256 checksums
+
+- Base APK `b43d9866d5c12c9667629e9b6e2503724d90312d577abbbf096da0aaeecc5d0a`
+- HD APK `50068d03cb96094e6c38de0dddd6a98063482e8f960b916475bb75454c5ba4e7`
 
 [Android 6–8.1 legacy download](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk) · [Legacy checksum](https://github.com/zeak6464/duelist-world-updates/releases/download/v2026.12.15/DuelistWorld-Android-AR-debug.apk.sha256). Those systems cannot follow this signing-key rotation. The older debug-signed build remains available and does not include these fixes.
 
-Physical devices and 16 KB pages remain unverified. The earlier report of a missing character in the office scene remains unverified.
+## New look and online play
 
-APK SHA-256 `27cc65cdb198a2a2b11478cace2b79d6d32310fc791343fae2e430e6565286cb`
+- New modern menus, duel screen, shop, tournament and Sealed Cup pages. Long card texts are easier to read on a laptop, and big summon animations only play for boss monsters by default.
+- Redesigned online menu, room list and rooms. Watching a duel now shows the normal table with both players' names.
+- Duel Academy is now an island you can walk around with other players, with holiday themes and events.
+- Ranked ladder: sign in with Discord from the Ladder page to earn points in ranked online duels.
+- Discord can show that you are playing Duelist World. Turn it off in Settings > Gameplay.
+
+## Characters and cards
+
+- New character maker with pieces from 112 characters.
+- Every card rarity has new foil. Gold names are gold, and each rarity has its own pattern.
+- More blocks and ready-made effects in the Duelist Forge.
+
+## Campaigns and modes
+
+- Campaign streets and rooms have a new 2.5D look, and many campaign duels and story steps were fixed.
+- Forbidden Memories shows which cards can be combined and has a card panel.
+- Turbo Duel screen redesigned. Dice and coins are fixed. Team duels put partners behind their own field.
+- Better controller support in menus, the shop, the deck editor and duels.
+- Languages: Spanish for cards, menus and part of the story. French, German, Italian and Portuguese for cards and main menus.
+
+Please report problems in #bug-reports on our Discord: https://discord.gg/PjzbJHwwMu
+
+When reporting a problem, include your platform, exact build, game mode, steps and the last duel log.
