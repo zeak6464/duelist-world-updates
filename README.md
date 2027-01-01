@@ -2,44 +2,46 @@
 
 ## Update 49 — December 31, 2026
 
-[Windows folder release](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-folder-49) · [Android Build 49](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-49)
+[Play on Windows](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-1b41f560011117b7/DuelistWorld.exe) · [Update an existing game](#update-an-existing-windows-game) · [Install both Android APKs](#android-installation)
 
-[Get the Windows folder release](#windows-folder-download) · [Install both Android APKs](#android-installation)
+<a id="windows-folder-download"></a>
 
-## Windows folder download
+## Windows in-game updates
 
 ### Update an existing Windows game
 
-1. If you have an older standalone EXE, use **Settings → Updates** first to reach **2026.12.25.7** (D0D4). Then close the game. [Earlier launcher instructions](https://github.com/zeak6464/duelist-world-updates/blob/f2fbb7b4e032326e1af46ca0ae9eb3c1cf8748d6/README.md#windows).
-2. Save [Update-DuelistWorld-49.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Update-DuelistWorld-49.exe) in a new folder and run it. Select your existing standalone EXE. The updater checks it and downloads **1.32 GB in five sections**. If interrupted, run the updater again in the same folder. It reuses every completed, verified section.
-3. Extract the resulting **DuelistWorld-Windows.zip** to a new writable folder. Keep the previous game until you confirm your saves. The old EXE stays unchanged.
-4. [Choose your save location](#choose-your-saves-before-first-launch) before starting **Duelist World\Duelist World.exe**.
+1. Open your usual standalone EXE. From the main menu choose **Settings → Updates → Windows Release**. Check for updates and accept the first patch. This adds support for larger games.
+2. Restart when prompted. Once the main menu loads, **exit the game completely**. Give the launcher a moment to finish, then reopen the same EXE.
+3. Accept Update 49 at startup or use **Settings → Updates → Download Update**. Restart when prompted. The game verifies each section and installs it automatically. Retry from the same install to resume after an interruption.
+4. Go to **Settings → Updates → Open Game Folder**. Make a shortcut to **Duelist World.exe** there. Close the game and test that shortcut, including your saves. Once that works, you can remove the original multi-gigabyte EXE. Keep the installation folder and any `Portable Data` folder.
 
-Updater SHA-256 `f8eeea027bb21489eba30a813c938cce02a75eb170d4f7f80f0dd08db248bf2c`
+The game chooses the download. An original 2026.12.25.7 EXE downloads **1.33 GB** after the first patch. Other standalone EXEs download **5.05 GB**, even if they previously updated to 2026.12.25.7. Both downloads use five sections. If your old EXE has no Windows update option, use the small download below.
 
 ### Full download for new installations and other versions
 
-Use this option if you do not have the original standalone EXE or the updater cannot verify it.
+1. Save [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-1b41f560011117b7/DuelistWorld.exe) (under 1 MB) to a writable location. Open it and choose an empty installation folder on your preferred drive, for example `D:\Games\Duelist World`. Allow 18 GB free during installation.
+2. The game downloads five sections, checks the files and starts automatically. If interrupted, reopen the downloaded EXE to resume.
+3. Start **`Current\Duelist World\Duelist World.exe`** inside your chosen folder to play directly. It checks for updates on startup and asks before downloading. You can play offline after installation or check manually from **Settings → Updates**.
 
-1. Save [Download-DuelistWorld-Windows.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Download-DuelistWorld-Windows.exe) in an empty writable folder. Allow about 18 GB free for all four parts, the assembled ZIP and the extracted game.
-2. Run the downloader. It verifies each part and joins all four into a single ZIP. If interrupted, run it again in the same folder.
-3. Extract **DuelistWorld-Windows.zip** to a new writable folder. Choose your save location before opening **Duelist World\Duelist World.exe**.
+Launcher SHA-256 `7d8ac1ef9d616cbdeb82f05e7c6367e7c97cc6c6535ec4f6d96ab0529387ffed`
 
-Downloader SHA-256 `c95254e65dce2009aab6b7e5c80c60fa418c479a3f2462c2c9560d23bb9e76fe`
+### Where files go
+
+- The default folder for new installs is `%USERPROFILE%\Games\Duelist World`. Game files go in `Current`. Temporary downloads and staging files stay under the installation folder. Windows remembers your choice in `%LOCALAPPDATA%\Duelist World\online-install-path.txt`.
+- To move a standard installation, open **Settings → Updates → Open Game Folder**. Close the game completely. Copy the entire installation folder containing `Current` and `drive-release.txt` to the new drive. Open the EXE inside the new copy and verify your saves before removing the old copy. Recreate your shortcut. Holding Shift when starting the small downloaded EXE lets you select a different installation location.
+- Check **Settings → Updates → Open Save Folder** before moving. Standard saves stay under `%APPDATA%\LOVE`. For a portable installation keep the whole `Portable Data` folder together, including `LOVE` and `Game` or `Game49`. Move it with the game. Keep a backup of your saves.
+
+### Already playing from the extracted Update 49 folder?
+
+The original offline folder cannot check for updates. Place [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-1b41f560011117b7/DuelistWorld.exe) beside `Duelist World.exe` in the folder containing `main.lua`. Keep your existing `portable.txt` setting. Launch **DuelistWorld.exe** (no space) from now on. It recognizes the original game and checks for updates without reinstalling it. Keep this small EXE.
 
 ### Choose your saves before first launch
 
-- **Existing desktop saves** — Rename `portable.txt` beside the new EXE to `portable.disabled` to use the usual Windows profile.
-- **Portable saves** — Leave `portable.txt` in place to save in `Portable Data` beside the EXE. To bring an existing portable profile across, close the game and copy your old `Portable Data\LOVE` folder into the new `Portable Data` folder. Keep the old copy until you have checked your saves.
+The small download uses your Windows profile by default. For portable saves, place an empty `portable.txt` beside the download first. The game then installs in `Portable Data\Game49` beside it and saves to `Portable Data\LOVE`.
 
-### Manual download
+This public repository hosts downloads, checksums and release notes. The full game source is not published here. [See the section checksums](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-1b41f560011117b7/windows-sections-v1.txt).
 
-Save all four parts in one folder with the downloader and run it there. You can also use the [PowerShell script](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/Download-DuelistWorld-Windows.ps1) with `powershell -NoProfile -File .\Download-DuelistWorld-Windows.ps1 -Offline`.
-
-[Part 1](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.001) · [Part 2](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.002) · [Part 3](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.003) · [Part 4](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.004) · [ZIP checksum](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-folder-49/DuelistWorld-Windows.zip.sha256)
-
-- PowerShell script SHA-256 `4998cfc0364270978e696472ab1985ed4aedf0aa795c0781a411caa2888819ae`
-- Assembled ZIP SHA-256 `de6fef6be205bbb73d0c1cd1db567821e7091c2883ab5bd6e85a652702d4aa79`
+[Optional offline installation files](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-folder-49) · [Android 49 installation](https://github.com/zeak6464/duelist-world-updates#android-installation)
 
 <a id="android-installation"></a>
 
