@@ -2,7 +2,7 @@
 
 ## Update 50
 
-[Windows download](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-50/DuelistWorld.exe) · [Windows release](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-50) · [Android release](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-50) · [Install Android](https://github.com/zeak6464/duelist-world-updates#android-installation)
+[Windows download](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-files-v1/DuelistWorld.exe) · [Windows release](https://github.com/zeak6464/duelist-world-updates/releases/tag/windows-50) · [Android release](https://github.com/zeak6464/duelist-world-updates/releases/tag/android-50) · [Android installer](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Migration-Installer.apk)
 
 ## What changed in Update 50
 
@@ -17,19 +17,24 @@
 
 ### Update an existing Windows game
 
-**Already using Update 49 with in-game updates?** Open your installed **Duelist World.exe** and accept the update at startup. Or go to **Settings → Updates → Check for Updates**, choose **Download Update**, then restart when prompted. Keep your installation folder. If interrupted, retry from the same game to reuse verified sections.
+**Update 49 → 50 downloads 13.52 MB in four resumable sections** on a managed installation. The game reuses unchanged files and updates 175 files.
 
-**Using an older standalone EXE?** Accept the first compatibility patch in **Settings → Updates**. Restart, let the menu load, exit completely, then reopen the same EXE and accept Update 50. When finished, go to **Settings → Updates → Open Game Folder** and make a shortcut to **Duelist World.exe**. Check that shortcut and your saves before removing the original large EXE.
+1. Close the game. Run the [new Windows game launcher](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-files-v1/DuelistWorld.exe) (under 1 MB) once. The EXE attached to the original Update 50 release predates file updates. For a portable installation, run the new launcher beside your existing `portable.txt` and `Portable Data`.
+2. If you have multiple installations, hold Shift when opening the launcher. Pick your existing game folder (from **Settings → Updates → Open Game Folder**) or the folder containing `Current` and `drive-release.txt`. Choosing an empty folder starts a full installation.
+3. Accept the **13.5 MB** update at startup or use **Settings → Updates → Check for Updates → Download Update**. Restart when prompted. If you see **5.08 GB**, cancel and check the launcher, installation folder and version. New installs and unsupported versions need the full game.
+4. Use your installed **Current\Duelist World\Duelist World.exe** as usual. It checks for updates directly. If the installed EXE was locked or customized, keep using the downloaded launcher.
 
-The installed game downloads **5.08 GB in five sections**. Players starting from the original 2026.12.25.7 standalone EXE can use a smaller **1.35 GB** download in five sections. The game selects the correct files automatically.
+**Already on Update 50?** Run the new launcher once to enable future file updates. Keep your installation and saves. A matching installation does not need another game download.
+
+**Using an older standalone EXE?** Accept the first compatibility patch in **Settings → Updates**. Restart, let the menu load, exit completely, then reopen the same EXE and accept Update 50. The original 2026.12.25.7 standalone EXE supports a 1.35 GB download. After installation, run the new launcher once as described above. Use **Settings → Updates → Open Game Folder** to create a shortcut to the installed game. Verify your saves before removing the large EXE.
 
 ### Full download for new installations and other versions
 
-1. Save [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-50/DuelistWorld.exe) (under 1 MB) to a writable location. Open it and choose an empty installation folder on your preferred drive, for example `D:\Games\Duelist World`. Allow 18 GB free during installation.
+1. Save [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-files-v1/DuelistWorld.exe) (under 1 MB) to a writable location. Open it and choose an empty installation folder on your preferred drive, for example `D:\Games\Duelist World`. Allow 18 GB free during installation.
 2. The game downloads five sections, checks the files and starts automatically. If interrupted, reopen the downloaded EXE to resume.
 3. Start **`Current\Duelist World\Duelist World.exe`** inside your chosen folder to play directly. It checks for updates on startup and asks before downloading. You can play offline after installation or check manually from **Settings → Updates**.
 
-Launcher SHA-256 `7d8ac1ef9d616cbdeb82f05e7c6367e7c97cc6c6535ec4f6d96ab0529387ffed`
+Launcher SHA-256 `a5b2cb6435331b775f26603e44c64adf1318c4ef43134f4c69e9108aa176063f`
 
 ### Where files go
 
@@ -39,7 +44,7 @@ Launcher SHA-256 `7d8ac1ef9d616cbdeb82f05e7c6367e7c97cc6c6535ec4f6d96ab0529387ff
 
 ### Already playing from the extracted Update 49 folder?
 
-The original offline folder cannot check for updates. Place [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-50/DuelistWorld.exe) beside `Duelist World.exe` in the folder containing `main.lua`. Keep your existing `portable.txt` setting. Launch **DuelistWorld.exe** (no space) from now on. Accept Update 50 when prompted. The launcher installs it separately and leaves the old folder in place. Keep this small EXE.
+The original offline folder cannot check for updates. Place [DuelistWorld.exe](https://github.com/zeak6464/duelist-world-updates/releases/download/windows-files-v1/DuelistWorld.exe) beside `Duelist World.exe` in the folder containing `main.lua`. Keep your existing `portable.txt` setting. Launch **DuelistWorld.exe** (no space) from now on. Accept Update 50 when prompted. The launcher installs it separately and leaves the old folder in place. Keep this small EXE.
 
 ### Choose your saves before first launch
 
@@ -57,7 +62,20 @@ Windows Update 50 ZIP SHA-256 `ea421ae3e1b66e748cc3eb73eff88d41fe6dabccc1ea49abb
 
 **Upgrading from Build 49?** Open **Settings → Updates** to get the two patches totaling 31.0 MB. Confirm the Android installation when prompted. Keep your app installed to preserve your saves.
 
-**New install or Build 48 and earlier?** Download both the [base APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Android.apk) and the [HD APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Android-hd.apk). Install the pair together with a split APK installer. The two files total 4.05 GB. Allow extra internal storage during installation. If Android rejects an update, keep your current app installed.
+**New to Duelist World?** [Download Duelist World Installer](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Migration-Installer.apk). This is the only APK you need to select. It downloads the game and HD artwork together.
+
+1. Open the small APK and install **Duelist World Installer**. If Android asks, allow your browser or file manager to install this APK. Open it and tap **Download game**. Use Wi-Fi for the 4.05 GB download and allow about 10 GB of free internal storage during setup. Keep the installer open. If interrupted, reopen it and resume.
+2. Tap **Allow installation** if prompted. Tap **Open permission settings**. Turn on **Allow from this source** for **Duelist World Installer**, then go back.
+3. Tap **Install Duelist World** → **Prepare installation**. When ready, tap **Confirm Android installation** → **Install**. Open **Duelist World**. Once the game opens, you can remove **Duelist World Installer** and turn off its install permission. Keep **Duelist World** installed.
+
+**Already on Build 50?** You’re up to date. Use **Settings → Updates** for future updates.
+
+**On Build 48 or earlier?** Keep the existing game installed to preserve saves. The installer can update compatible signed versions. If it reports an incompatible build, keep your game and saves in place.
+
+<details>
+<summary>Advanced manual installation with both APKs</summary>
+
+Download both the [base APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Android.apk) and the [HD APK](https://github.com/zeak6464/duelist-world-updates/releases/download/android-50/DuelistWorld-Android-hd.apk). Install the pair together with a split APK installer. The two files total 4.05 GB. Allow extra internal storage during installation. If Android rejects an update, keep your current app installed.
 
 With Android platform tools and one authorized device connected, run this command in the download folder.
 
@@ -65,7 +83,11 @@ With Android platform tools and one authorized device connected, run this comman
 adb install-multiple -r DuelistWorld-Android.apk DuelistWorld-Android-hd.apk
 ```
 
+</details>
+
 ### SHA-256 checksums
+
+- Installer `8587a376e5e739cc82630ba190dfa6b5eb2b8f51fb84120a0ce272c06c4316c4`
 
 - Base APK `8d846700282888214a61dd1c2d97c7174748578429297ae1588d5e2637d5d0e4`
 - HD APK `e78614914b62042723c9d817465b0eb58870bebd36b81c54b860dc970adb1ddd`
